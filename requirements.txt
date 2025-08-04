@@ -1,0 +1,13 @@
+streamlit
+python-dotenv 
+langchain
+langchain_core
+langchain_community 
+openai 
+langchain-openai
+langchain-google-genai 
+langchain-anthropic 
+sqlalchemy 
+sqlalchemy-bigquery 
+google-cloud-bigquery
+google-cloud-bigquery-storage
